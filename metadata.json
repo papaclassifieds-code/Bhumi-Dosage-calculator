@@ -1,0 +1,5 @@
+{
+  "name": "Bhumi Fertilizer Calculator",
+  "description": "A user-friendly mobile web app for farmers to calculate fertilizer dosage based on land size and crop type. Features English and Hindi support.",
+  "requestFramePermissions": []
+}
